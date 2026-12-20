@@ -11,7 +11,7 @@ So I added 4 more search engines:
 
 * **DuckDuckGo** - Reliable, privacy-focused
 * **Bing** - Fast and reliable  
-* **Google** - Still there (Often blocked due to bot detection (YMMV)
+* **Google** - Opens in your browser, because Google blocks searches from scripts
 * **Brave Search** - Privacy-focused, independent
 * **Yandex** - Different results, reliable
 
@@ -23,11 +23,9 @@ Here you can read the article about Dorks Eye:
 
 https://hackingpassion.com/dorks-eye-google-hacking-dork-scraping-and-searching-script/
 
-**New article about v2.0 coming soon on HackingPassion.com**
-
 ****
 
-![Screenshot](Img/dork-eye-banner.png)
+![Screenshot](images/dork-eye-banner.png)
 ***
 
 You can save the output in a file. You decide how many results you want.
@@ -51,7 +49,7 @@ But be careful. Too many requests in a short time = captchas or IP blocks. That'
 
 ****
 
-![Screenshot](Img/dorks-eye.png)
+![Screenshot](images/dorks-eye.png)
 ****
 
 ## Install Dorks Eye
@@ -103,7 +101,7 @@ pip3 install -r requirements.txt
 python3 dorks-eye.py
 ```
 
-You'll be asked to choose your search engine (1-6), or select option 6 to search ALL engines at once.
+You'll be asked to choose your search engine (1-5), or select option 6 to search ALL engines at once.
 
 To deactivate the virtual environment when done:
 ```bash
@@ -131,7 +129,7 @@ python dorks-eye.py
 
 ****
 
-![Screenshot](Img/vb2.png)
+![Screenshot](images/vb2.png)
 ****
 
 ## A collection of Dorks:
@@ -142,25 +140,30 @@ python dorks-eye.py
 
 ****
 
-![Screenshot](Img/banner_dork-list.png)
+![Screenshot](images/banner_dork-list.png)
 ****
 
-## Video Dorks Eye on YouTube:
+## The book
 
-New video coming soon showing v2.0 with all 5 search engines!
+Dorks Eye is by Jolanda de Koff, the author of The Hacking Book: Think Like a Hacker. An Eye-Opening, Hands-On Guide to Ethical Hacking and Penetration Testing.
 
-****
+<a href="https://link.amazon/B0eAVADTC"><img src="images/the-hacking-book.jpg" alt="The Hacking Book by Jolanda de Koff" width="260"></a>
+
+Get the book on Amazon: [link.amazon/B0eAVADTC](https://link.amazon/B0eAVADTC)
+(Paid Link)
+
+***
 
 # Contact
 
 Social Networks - Connect
 
 * Website: [HackingPassion.com](https://hackingpassion.com)
-* [Facebook Personal](https://www.facebook.com/profile.php?id=100069546190609)
 * [LinkedIn](https://www.linkedin.com/in/jolandadekoff/)
 * [YouTube](https://www.youtube.com/@HackingPassion)
-* [Facebook Page](https://www.facebook.com/ethical.hack.group)
+* [Facebook Page](https://www.facebook.com/ethical.hack.group/)
 * [Facebook Group](https://www.facebook.com/groups/ethical.hack.group/)
+* Email: [info@hackingpassion.com](mailto:info@hackingpassion.com)
 
 ***
 
@@ -185,8 +188,4 @@ HACKING IS NOT A HOBBY, BUT A WAY OF LIFE 🎯
 
 I developed Dorks Eye because I'm passionate about this. Donations are one of the many ways to support what I do.
 
-[Donate](https://hackingpassion.com/donate/)
-
-BAT: Use [Brave](https://brave.com/bul891) and donate on any of my web pages/profiles
-
-[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=R96YN2PUS8V8W)
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/paypalme/hackingpassion)
